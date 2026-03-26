@@ -72,65 +72,72 @@ function AnimatedSection({
 function WhatsAppMockup() {
   const { ref, visible } = useInView(0.2);
 
-  const messages = [
+  type MessagePart = string | { bold: string };
+  type Message = {
+    from: "patient" | "ai";
+    parts: MessagePart[];
+    time: string;
+  };
+
+  const messages: Message[] = [
     {
       from: "patient",
-      text: "oi, boa noite",
+      parts: ["oi, boa noite"],
       time: "21:32",
     },
     {
       from: "ai",
-      text: "Boa noite! Tudo bem? Aqui e a Ana, da Clinica Dra. Marina. Como posso te ajudar? 👋🏻",
+      parts: ["Boa noite! Tudo bem? Aqui é a Ana, da Clínica Dra. Marina. Como posso te ajudar? 👋🏻"],
       time: "21:32",
     },
     {
       from: "patient",
-      text: "to com uma dor nas costas ja faz uns dias e queria ver se a dra atende isso",
+      parts: ["tô com uma dor nas costas já faz uns dias e queria ver se a dra atende isso"],
       time: "21:33",
     },
     {
       from: "ai",
-      text: "Entendi, que chato isso. Dor nas costas prolongada realmente precisa de atenção.",
+      parts: ["Entendi, que chato isso. Dor nas costas prolongada realmente precisa de atenção."],
       time: "21:33",
     },
     {
       from: "ai",
-      text: "A Dra. Marina e ortopedista e atende sim esse tipo de caso. A consulta particular custa R$ 350.",
+      parts: ["A Dra. Marina é ortopedista e atende sim esse tipo de caso. A consulta particular custa R$ 350."],
       time: "21:33",
     },
     {
       from: "patient",
-      text: "ta bom, quero marcar. tem pra essa semana?",
+      parts: ["tá bom, quero marcar. tem pra essa semana?"],
       time: "21:34",
     },
     {
       from: "ai",
-      text: "Deixa eu ver aqui pra voce...",
+      parts: ["Deixa eu ver aqui pra você..."],
       time: "21:34",
     },
     {
       from: "ai",
-      text: "Tem quinta-feira as 14h ou sexta as 9h30. Qual fica melhor pra voce?",
+      parts: ["Tem quinta-feira às 14h ou sexta às 9h30. Qual fica melhor pra você?"],
       time: "21:34",
     },
     {
       from: "patient",
-      text: "quinta 14h",
+      parts: ["quinta 14h"],
       time: "21:35",
     },
     {
       from: "ai",
-      text: "Perfeito! Pra confirmar, preciso de algumas informacoes rapidas:\n\nQual o seu *nome completo*?",
+      parts: ["Perfeito! Pra confirmar, preciso de algumas informações rápidas:\n\nQual o seu ", { bold: "nome completo" }, "?"],
       time: "21:35",
     },
     {
       from: "patient",
-      text: "Ricardo Almeida",
+      parts: ["Ricardo Almeida"],
       time: "21:35",
     },
     {
       from: "ai",
-      text: "Pronto, Ricardo! Sua consulta ta confirmada ✅\n\n*Dra. Marina Oliveira*\nQuinta, 27/03 as 14h\nRua das Flores, 240 - sala 12\n\nVoce vai receber um lembrete amanha e 2h antes da consulta. Qualquer coisa e so chamar aqui 💙",
+      parts: ["Pronto, Ricardo! Sua consulta tá confirmada ✅\n\n", { bold: "Dra. Marina Oliveira" }, "\nQuinta, 27/03 às 14h\nRua das Flores, 240 - sala 12\n\nVocê vai receber um lembrete amanhã e 2h antes da consulta. Qualquer coisa é só chamar aqui 💙"],
       time: "21:35",
     },
   ];
@@ -151,7 +158,7 @@ function WhatsAppMockup() {
           </div>
           <div>
             <p className="text-sm font-semibold !text-white">
-              Clinica Dra. Marina
+              Clínica Dra. Marina
             </p>
             <div className="flex items-center gap-1.5">
               <span className="w-1.5 h-1.5 rounded-full bg-green-400 animate-pulse" />
@@ -179,7 +186,15 @@ function WhatsAppMockup() {
                     : "bg-white"
                 }`}
               >
-                <p className="!text-gray-900 whitespace-pre-line">{msg.text}</p>
+                <p className="!text-gray-900 whitespace-pre-line">
+                  {msg.parts.map((part, j) =>
+                    typeof part === "string" ? (
+                      <span key={j}>{part}</span>
+                    ) : (
+                      <strong key={j} className="font-bold">{part.bold}</strong>
+                    )
+                  )}
+                </p>
                 <p className="text-[10px] !text-gray-500 text-right mt-0.5">
                   {msg.time}
                 </p>
@@ -248,7 +263,7 @@ export default function Home() {
                 >
                   A maioria das clínicas perde pacientes no WhatsApp por um
                   motivo simples: demora. O Nexus resolve isso com atendimento
-                  automático e inteligente — 24 horas por dia, sem depender de
+                  automático e inteligente. 24 horas por dia, sem depender de
                   secretária.
                 </p>
 
