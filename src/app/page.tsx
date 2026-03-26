@@ -254,20 +254,22 @@ export default function Home() {
                   porque ninguém respondeu a tempo?
                 </h1>
 
-                <p
-                  className="text-base sm:text-lg lg:text-xl text-muted-foreground leading-relaxed mb-8 max-w-xl"
+                <div
+                  className="mb-8 max-w-xl"
                   style={{
                     animation: "fade-in-up 0.6s ease-out 0.15s forwards",
                     opacity: 0,
                   }}
                 >
-                  A maioria das clínicas perde pacientes no WhatsApp por um
-                  motivo simples: demora.
-                  <br className="hidden sm:block" />
-                  <br className="hidden sm:block" />
-                  O Nexus resolve isso com atendimento automático e inteligente.
-                  24 horas por dia, sem depender de secretária.
-                </p>
+                  <p className="text-base sm:text-lg lg:text-xl text-muted-foreground leading-relaxed mb-4">
+                    A maioria das clínicas perde pacientes no WhatsApp por um
+                    motivo simples: demora.
+                  </p>
+                  <p className="text-base sm:text-lg lg:text-xl text-muted-foreground leading-relaxed">
+                    O Nexus resolve isso com atendimento automático e inteligente.
+                    24 horas por dia, sem depender de secretária.
+                  </p>
+                </div>
 
                 <a
                   href={WHATSAPP_URL}
