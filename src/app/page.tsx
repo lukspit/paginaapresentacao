@@ -262,9 +262,11 @@ export default function Home() {
                   }}
                 >
                   A maioria das clínicas perde pacientes no WhatsApp por um
-                  motivo simples: demora. O Nexus resolve isso com atendimento
-                  automático e inteligente. 24 horas por dia, sem depender de
-                  secretária.
+                  motivo simples: demora.
+                  <br className="hidden sm:block" />
+                  <br className="hidden sm:block" />
+                  O Nexus resolve isso com atendimento automático e inteligente.
+                  24 horas por dia, sem depender de secretária.
                 </p>
 
                 <a
@@ -311,15 +313,15 @@ export default function Home() {
 
             <AnimatedSection delay={0.1}>
               <p className="text-base sm:text-lg text-muted-foreground leading-relaxed mb-4">
-                O Nexus é uma inteligência artificial que atende os pacientes da
-                sua clínica pelo WhatsApp. Ela responde dúvidas, apresenta seus
-                serviços, agenda consultas direto no Google Calendar, confirma
-                presença e faz follow-up com quem não respondeu.
+                O Nexus é uma IA que atende seus pacientes pelo WhatsApp, agenda
+                consultas no Google Calendar, confirma presença e faz follow-up
+                com quem não respondeu.
               </p>
               <p className="text-base sm:text-lg text-muted-foreground leading-relaxed mb-10">
-                Não é uma agência. Não é um chatbot genérico. É um sistema feito
-                para clínicas, que funciona no piloto automático e que você
-                configura em minutos.
+                Não é uma agência. Não é um chatbot genérico.
+                <br />
+                É um sistema feito para clínicas, que funciona no piloto
+                automático e que você configura em minutos.
               </p>
             </AnimatedSection>
 
@@ -371,19 +373,19 @@ export default function Home() {
                   step: 1,
                   icon: Plug,
                   title: "Conecte seu WhatsApp e sua agenda",
-                  desc: "Integre o WhatsApp da clínica e seu Google Calendar. O processo leva menos de 20 minutos e não precisa de nenhum conhecimento técnico.",
+                  desc: "WhatsApp da clínica + Google Calendar. Menos de 20 minutos, sem conhecimento técnico.",
                 },
                 {
                   step: 2,
                   icon: Settings,
                   title: "Configure o perfil da sua clínica",
-                  desc: "Informe seus serviços, horários, valores e regras de agendamento. A IA aprende o contexto da sua clínica para atender de forma personalizada.",
+                  desc: "Serviços, horários, valores e regras de agendamento. A IA aprende o contexto da sua clínica.",
                 },
                 {
                   step: 3,
                   icon: Smartphone,
                   title: "A IA começa a atender",
-                  desc: "Pacientes que mandarem mensagem no WhatsApp recebem atendimento imediato. Consultas são agendadas automaticamente. Você acompanha tudo pelo painel.",
+                  desc: "Atendimento imediato no WhatsApp. Consultas agendadas automaticamente. Tudo visível no painel.",
                 },
               ].map((item, i) => (
                 <AnimatedSection key={item.step} delay={i * 0.12}>
@@ -433,10 +435,9 @@ export default function Home() {
                     </h3>
                   </div>
                   <p className="text-muted-foreground leading-relaxed">
-                    Seu paciente manda mensagem às 22h de uma terça-feira. Em
-                    vez de esperar até amanhã, ele recebe resposta na hora, tira
-                    dúvidas e agenda a consulta. Quando sua secretária chega de
-                    manhã, a agenda já está preenchida.
+                    Paciente manda mensagem às 22h. Em vez de esperar até
+                    amanhã, recebe resposta na hora e agenda a consulta.
+                    Sua secretária chega de manhã e a agenda já está preenchida.
                   </p>
                 </div>
               </AnimatedSection>
@@ -451,10 +452,8 @@ export default function Home() {
                     </h3>
                   </div>
                   <p className="text-sm text-muted-foreground leading-relaxed">
-                    O Nexus envia confirmação automática 24 horas e 2 horas
-                    antes de cada consulta. O paciente confirma ou reagenda
-                    direto pelo WhatsApp. Menos buracos na agenda, menos
-                    faturamento perdido.
+                    Confirmação automática 24h e 2h antes de cada consulta.
+                    O paciente confirma ou reagenda direto pelo WhatsApp.
                   </p>
                 </div>
               </AnimatedSection>
@@ -467,9 +466,8 @@ export default function Home() {
                     <h3 className="font-bold">Agenda sem buracos</h3>
                   </div>
                   <p className="text-sm text-muted-foreground leading-relaxed">
-                    A IA faz follow-up automático com pacientes que não
-                    confirmaram ou que mostraram interesse mas não marcaram.
-                    Menos horários vazios, mais previsibilidade de faturamento.
+                    Follow-up automático com quem não confirmou ou mostrou
+                    interesse mas não marcou. Menos horários vazios.
                   </p>
                 </div>
               </AnimatedSection>
@@ -484,9 +482,8 @@ export default function Home() {
                     </h3>
                   </div>
                   <p className="text-sm text-muted-foreground leading-relaxed">
-                    O Nexus é um produto. Você configura, funciona. Sem contrato
-                    com agência, sem depender de freelancer, sem mensalidade de
-                    gestão. O controle é seu.
+                    Você configura, funciona. Sem contrato com agência, sem
+                    freelancer, sem mensalidade de gestão.
                   </p>
                 </div>
               </AnimatedSection>
@@ -534,9 +531,7 @@ export default function Home() {
                     <span className="text-3xl font-bold">R$ 497</span>
                     <span className="text-muted-foreground text-sm">/mês</span>
                   </div>
-                  <p className="text-sm text-muted-foreground mb-5">
-                    Ideal para consultórios com 1 profissional
-                  </p>
+                  <div className="mb-5" />
                   <ul className="space-y-2.5 text-sm flex-1">
                     {[
                       "Atendimento IA 24h no WhatsApp",
@@ -566,9 +561,7 @@ export default function Home() {
                     <span className="text-3xl font-bold">R$ 697</span>
                     <span className="text-muted-foreground text-sm">/mês</span>
                   </div>
-                  <p className="text-sm text-muted-foreground mb-5">
-                    Ideal para clínicas com 2-3 profissionais
-                  </p>
+                  <div className="mb-5" />
                   <ul className="space-y-2.5 text-sm flex-1">
                     {[
                       "Tudo do Plano Base",
