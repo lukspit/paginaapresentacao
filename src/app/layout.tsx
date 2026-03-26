@@ -23,6 +23,20 @@ export const metadata: Metadata = {
   title: "Nexus | Atendimento inteligente para clínicas",
   description:
     "Sua clínica atendendo pacientes no WhatsApp 24h por dia, agendando consultas e confirmando automaticamente. Sem contratar ninguém.",
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "32x32" },
+      { url: "/favicon.png", sizes: "48x48", type: "image/png" },
+    ],
+    apple: "/apple-icon.png",
+  },
+  openGraph: {
+    title: "Nexus | Atendimento inteligente para clínicas",
+    description:
+      "Sua clínica atendendo pacientes no WhatsApp 24h por dia, agendando consultas e confirmando automaticamente.",
+    type: "website",
+    locale: "pt_BR",
+  },
 };
 
 export default function RootLayout({
