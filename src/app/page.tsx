@@ -314,8 +314,8 @@ export default function Home() {
             <AnimatedSection delay={0.1}>
               <p className="text-base sm:text-lg text-muted-foreground leading-relaxed mb-4">
                 O Nexus é uma IA que atende seus pacientes pelo WhatsApp, agenda
-                consultas no Google Calendar, confirma presença e faz follow-up
-                com quem não respondeu.
+                consultas no Google Calendar, confirma presença e retoma
+                contato com quem não respondeu.
               </p>
               <p className="text-base sm:text-lg text-muted-foreground leading-relaxed mb-10">
                 Não é uma agência. Não é um chatbot genérico.
@@ -341,7 +341,7 @@ export default function Home() {
                 {
                   icon: UserCheck,
                   title: "Recupera",
-                  desc: "Follow-up automático de quem não respondeu",
+                  desc: "Retoma contato automático com quem não respondeu",
                 },
               ].map((item, i) => (
                 <AnimatedSection key={item.title} delay={0.15 + i * 0.1}>
@@ -466,8 +466,8 @@ export default function Home() {
                     <h3 className="font-bold">Agenda sem buracos</h3>
                   </div>
                   <p className="text-sm text-muted-foreground leading-relaxed">
-                    Follow-up automático com quem não confirmou ou mostrou
-                    interesse mas não marcou. Menos horários vazios.
+                    Retoma contato automático com quem não confirmou ou
+                    mostrou interesse mas não marcou. Menos horários vazios.
                   </p>
                 </div>
               </AnimatedSection>
@@ -568,9 +568,9 @@ export default function Home() {
                       "Até 3 agendas",
                       "Até 1.500 atendimentos/mês",
                       "Confirmação automática de consultas",
-                      "Follow-up automático de pacientes",
+                      "Retoma contato com pacientes que não responderam",
                       "Lembretes de consulta (24h e 2h antes)",
-                      "Painel analítico",
+                      "Painel com métricas e relatórios",
                       "Suporte prioritário via WhatsApp",
                     ].map((item) => (
                       <li key={item} className="flex items-start gap-2">
